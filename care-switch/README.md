@@ -28,3 +28,4 @@ Hospital names are examples of Bengaluru facilities, but doctor names, qualifica
 
 ## Team collaboration
 For a beginner team, nominate one integration lead to manage the main GitHub repository. Other members should work on separate branches or separate files, commit frequently, and ask the integration lead to review before merging.
+Design module maintained by Member 1
